@@ -81,33 +81,6 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
-        {/* Google Search Console verification */}
-        <meta
-          name="google-site-verification"
-          content={
-            process.env.NEXT_PUBLIC_GSC_VERIFICATION ||
-            "zYDs8Nl_zN3nTu5lIMvJXpTZyfde3xx7WXRdO-HxNjE"
-          }
-        />
-        <meta
-          name="google-site-verification"
-          content="zYDs8Nl_zN3nTu5lIMvJXpTZyfde3xx7WXRdO-HxNjE"
-        />
-
-        {/* Google Analytics */}
-        <Script
-          strategy="afterInteractive"
-          src={`https://www.googletagmanager.com/gtag/js?id=G-J8LCCNRL0L`}
-        />
-        <Script id="google-analytics" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-
-            gtag('config', 'G-J8LCCNRL0L');
-          `}
-        </Script>
 
         {/* Razorpay Checkout (client side) */}
         <Script
